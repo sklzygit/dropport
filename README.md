@@ -1,10 +1,12 @@
-﻿# DropPort
+# DropPort
 
 Route file drops to individual elements in Tauri 2 and the browser.
 One listener per document picks the deepest enabled zone under the cursor.
 Use it for nested import panels, attachment boxes or multiple editor panes.
 
 **[Download v0.1.0](https://github.com/sklzygit/dropport/releases/tag/v0.1.0)** · TypeScript · ESM · Optional React 18+ · MIT
+
+[Download the offline demo](https://github.com/sklzygit/dropport/releases/download/v0.1.0/DropPort.html) and open DropPort.html in your browser. No setup or network connection is required after download.
 
 ## Install
 
@@ -105,6 +107,7 @@ simulate inputs without opening files.
 
 | Command | Purpose |
 | --- | --- |
+| npm run demo:offline | Build demo/dist/DropPort.html |
 | npm run desktop | Launch the Tauri app for real OS drops |
 | npm test | Compile the library and run Playwright in Edge on Windows or Chromium elsewhere |
 | npm run smoke | Run a hidden Tauri webview and inject native events from Rust |

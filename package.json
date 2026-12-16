@@ -36,7 +36,8 @@
     "test": "npm run build && playwright test",
     "desktop": "npm run demo:build && cargo run --manifest-path desktop/Cargo.toml",
     "smoke": "npm run demo:build && cargo run --manifest-path desktop/Cargo.toml -- --smoke",
-    "prepack": "npm run build"
+    "prepack": "npm run build",
+    "demo:offline": "npm run demo:build && node demo/standalone.js"
   },
   "peerDependencies": {
     "react": ">=18"
