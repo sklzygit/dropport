@@ -1,0 +1,135 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  background: #f8f7ef;
+  color: #172e29;
+  font: 16px system-ui;
+}
+main {
+  max-width: 980px;
+  margin: auto;
+  padding: 30px 5%;
+}
+header,
+footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+header {
+  border-bottom: 1px solid #bec8bf;
+  padding-bottom: 20px;
+  font-size: 20px;
+}
+.mark {
+  background: #17493e;
+  color: #dfff84;
+  border-radius: 8px;
+  padding: 2px 9px;
+}
+code,
+small {
+  font: 600 12px monospace;
+  letter-spacing: 0.06em;
+}
+h1 {
+  font-size: clamp(30px, 5vw, 52px);
+  letter-spacing: -0.05em;
+  margin: 32px 0 0;
+}
+p {
+  color: #526762;
+  margin: 8px 0 26px;
+}
+.grid {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 16px;
+}
+section {
+  border-radius: 20px;
+  padding: 24px;
+  background: #d8eadf;
+  border: 2px dashed #92b5a1;
+}
+h2 {
+  margin: 6px 0 14px;
+  font-size: 26px;
+}
+#photos {
+  background: #f7f9ec;
+  margin-top: 18px;
+  padding: 18px;
+}
+#docs {
+  background: #e4e4fa;
+  border-color: #a1a5c8;
+  overflow: hidden;
+  position: relative;
+}
+button {
+  border: 1px solid #172e2955;
+  background: transparent;
+  border-radius: 24px;
+  padding: 8px 14px;
+  font-weight: 600;
+  color: inherit;
+  cursor: pointer;
+}
+button:hover {
+  background: #fff9;
+}
+section[data-over="true"] {
+  background: #dcff83 !important;
+  border-color: #17493e !important;
+}
+footer {
+  margin: 18px 0;
+  font-size: 14px;
+}
+input {
+  accent-color: #17493e;
+}
+aside {
+  background: #163b34;
+  color: #f8f7ef;
+  padding: 20px;
+  border-radius: 12px;
+  overflow-wrap: anywhere;
+}
+aside code {
+  color: #dfff84;
+  margin-right: 16px;
+}
+aside div + div {
+  margin-top: 8px;
+}
+.paper {
+  position: absolute;
+  right: 16%;
+  bottom: -44px;
+  width: 145px;
+  height: 180px;
+  background: #fff;
+  transform: rotate(12deg);
+  box-shadow: -10px 10px #969ade;
+  border-radius: 8px;
+  padding: 22px;
+}
+.paper div {
+  height: 75px;
+  background: repeating-linear-gradient(#abaeda 0 5px, transparent 5px 16px);
+}
+@media (max-width: 640px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+  .paper {
+    display: none;
+  }
+  header code {
+    font-size: 10px;
+  }
+}

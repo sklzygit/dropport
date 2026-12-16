@@ -1,0 +1,62 @@
+{
+  "name": "tauri-dropport",
+  "version": "0.1.0",
+  "type": "module",
+  "license": "MIT",
+  "description": "Route native Tauri v2 file paths or browser files to individual DOM drop zones with optional React hooks",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sklzygit/dropport.git"
+  },
+  "keywords": [
+    "tauri",
+    "react",
+    "dropzone",
+    "drag-and-drop",
+    "typescript"
+  ],
+  "files": [
+    "dist"
+  ],
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./react": {
+      "types": "./dist/react.d.ts",
+      "import": "./dist/react.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc",
+    "demo": "vite demo",
+    "demo:build": "vite build demo --base ./",
+    "test": "npm run build && playwright test",
+    "desktop": "npm run demo:build && cargo run --manifest-path desktop/Cargo.toml",
+    "smoke": "npm run demo:build && cargo run --manifest-path desktop/Cargo.toml -- --smoke",
+    "prepack": "npm run build"
+  },
+  "peerDependencies": {
+    "react": ">=18"
+  },
+  "peerDependenciesMeta": {
+    "react": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.55",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "prettier": "^3",
+    "react": "^19",
+    "react-dom": "^19",
+    "typescript": "^5.9",
+    "vite": "^7"
+  },
+  "dependencies": {
+    "@tauri-apps/api": "^2.13.0"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "productName": "DropPort",
+  "version": "0.1.0",
+  "identifier": "dev.sklzy.dropport",
+  "build": { "frontendDist": "../demo/dist" },
+  "app": {
+    "windows": [],
+    "security": {
+      "capabilities": [
+        {
+          "identifier": "demo",
+          "windows": ["main"],
+          "permissions": ["core:event:default"]
+        }
+      ]
+    }
+  },
+  "bundle": { "active": false, "icon": ["icons/icon.ico"] }
+}
