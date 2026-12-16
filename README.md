@@ -4,14 +4,14 @@ Route file drops to individual elements in Tauri 2 and the browser.
 One listener per document picks the deepest enabled zone under the cursor.
 Use it for nested import panels, attachment boxes or multiple editor panes.
 
-**[Download v0.1.0](https://github.com/sklzygit/dropport/releases/tag/v0.1.0)** · TypeScript · ESM · Optional React 18+ · MIT
+[npm](https://www.npmjs.com/package/tauri-dropport) · **[Download v0.1.0](https://github.com/sklzygit/dropport/releases/tag/v0.1.0)** · TypeScript · ESM · Optional React 18+ · MIT
 
 [Download the offline demo](https://github.com/sklzygit/dropport/releases/download/v0.1.0/DropPort.html) and open DropPort.html in your browser. No setup or network connection is required after download.
 
 ## Install
 
 ```sh
-npm install https://github.com/sklzygit/dropport/releases/download/v0.1.0/tauri-dropport-0.1.0.tgz
+npm install tauri-dropport
 ```
 
 In Tauri, leave native drag and drop enabled and allow event listening and
